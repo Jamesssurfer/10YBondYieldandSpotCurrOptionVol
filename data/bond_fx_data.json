@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-04T02:51:24Z",
-  "as_of_date": "2026-12-03",
+  "generated_at": "2026-12-05T08:25:53Z",
+  "as_of_date": "2026-12-04",
   "yields": {
     "snapshot_pct": {
-      "Japan": 2.75,
-      "Australia": 4.89,
-      "New Zealand": 4.8,
-      "Britain": 5.26,
-      "Switzerland": 0.6,
-      "United States": 5.09,
-      "Canada": 3.85,
+      "Japan": 2.76,
+      "Australia": 4.86,
+      "New Zealand": 4.79,
+      "Britain": 5.18,
+      "Switzerland": 0.58,
+      "United States": 5.02,
+      "Canada": 3.75,
       "Euro Area": null,
-      "Euro": 3.96,
-      "Germany": 3.29,
-      "France": 4.61,
-      "Italy": 4.32,
-      "Spain": 3.84,
-      "Netherlands": 3.41,
-      "Belgium": 4.28
+      "Euro": 3.89,
+      "Germany": 3.22,
+      "France": 4.53,
+      "Italy": 4.24,
+      "Spain": 3.76,
+      "Netherlands": 3.34,
+      "Belgium": 4.22
     },
     "snapshot_raw": {
-      "date": "2026-12-03",
-      "Japan": 0.02745,
-      "Australia": 0.04894,
-      "New Zealand": 0.04796,
-      "Britain": 0.05263,
-      "Switzerland": 0.00601,
-      "United States": 0.05092,
-      "Canada": 0.03847,
+      "date": "2026-12-04",
+      "Japan": 0.02755,
+      "Australia": 0.04855,
+      "New Zealand": 0.04789,
+      "Britain": 0.05177,
+      "Switzerland": 0.00584,
+      "United States": 0.05019,
+      "Canada": 0.03753,
       "Euro Area": null,
-      "Euro": 0.039586666666666666,
-      "Germany": 0.03293,
-      "France": 0.04609,
-      "Italy": 0.04322,
-      "Spain": 0.03835,
-      "Netherlands": 0.03411,
-      "Belgium": 0.04282
+      "Euro": 0.038855,
+      "Germany": 0.03224,
+      "France": 0.04531,
+      "Italy": 0.04236,
+      "Spain": 0.03762,
+      "Netherlands": 0.0334,
+      "Belgium": 0.0422
     },
     "history": [
       {
@@ -905,34 +905,52 @@
       {
         "date": "2026-12-03",
         "Japan": 0.02745,
-        "Australia": 0.04894,
+        "Australia": 0.04916,
         "New Zealand": 0.04796,
-        "Britain": 0.05263,
-        "Switzerland": 0.00601,
+        "Britain": 0.05249,
+        "Switzerland": 0.006,
         "United States": 0.05092,
         "Canada": 0.03847,
-        "Euro Area": null,
-        "Euro": 0.039586666666666666,
+        "Euro Area": 0.03826,
+        "Euro": 0.039595,
         "Germany": 0.03293,
-        "France": 0.04609,
-        "Italy": 0.04322,
-        "Spain": 0.03835,
-        "Netherlands": 0.03411,
-        "Belgium": 0.04282
+        "France": 0.04608,
+        "Italy": 0.04321,
+        "Spain": 0.03838,
+        "Netherlands": 0.0341,
+        "Belgium": 0.04287
+      },
+      {
+        "date": "2026-12-04",
+        "Japan": 0.02755,
+        "Australia": 0.04855,
+        "New Zealand": 0.04789,
+        "Britain": 0.05177,
+        "Switzerland": 0.00584,
+        "United States": 0.05019,
+        "Canada": 0.03753,
+        "Euro Area": null,
+        "Euro": 0.038855,
+        "Germany": 0.03224,
+        "France": 0.04531,
+        "Italy": 0.04236,
+        "Spain": 0.03762,
+        "Netherlands": 0.0334,
+        "Belgium": 0.0422
       }
     ],
     "key_spreads_latest": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "US - Germany": 0.018,
-      "Italy - Germany": 0.0103,
+      "Italy - Germany": 0.0101,
       "Spain - Germany": 0.0054,
-      "France - Germany": 0.0132,
-      "AU - US": -0.002,
-      "NZ - US": -0.003,
-      "US - Japan": 0.0235,
-      "GB - US": 0.0017,
-      "US - Canada": 0.0125,
-      "US - Switzerland": 0.0449
+      "France - Germany": 0.0131,
+      "AU - US": -0.0016,
+      "NZ - US": -0.0023,
+      "US - Japan": 0.0226,
+      "GB - US": 0.0016,
+      "US - Canada": 0.0127,
+      "US - Switzerland": 0.0444
     },
     "key_spreads_history": [
       {
@@ -1565,40 +1583,53 @@
         "Italy - Germany": 0.0103,
         "Spain - Germany": 0.0054,
         "France - Germany": 0.0132,
-        "AU - US": -0.002,
+        "AU - US": -0.0018,
         "NZ - US": -0.003,
         "US - Japan": 0.0235,
-        "GB - US": 0.0017,
+        "GB - US": 0.0016,
         "US - Canada": 0.0125,
         "US - Switzerland": 0.0449
+      },
+      {
+        "date": "2026-12-04",
+        "US - Germany": 0.018,
+        "Italy - Germany": 0.0101,
+        "Spain - Germany": 0.0054,
+        "France - Germany": 0.0131,
+        "AU - US": -0.0016,
+        "NZ - US": -0.0023,
+        "US - Japan": 0.0226,
+        "GB - US": 0.0016,
+        "US - Canada": 0.0127,
+        "US - Switzerland": 0.0444
       }
     ]
   },
   "fx_vols": {
     "surfaces": {
       "EURUSD": {
-        "as_of": "2026-12-03",
-        "spot": 1.0817,
+        "as_of": "2026-12-04",
+        "spot": 1.0826,
         "term_structure": {
-          "ON": 0.0772,
-          "1W": 0.0884,
-          "1M": 0.0625,
-          "3M": 0.0624,
-          "6M": 0.0653
+          "ON": 0.0418,
+          "1W": 0.0703,
+          "1M": 0.0595,
+          "3M": 0.0605,
+          "6M": 0.064
         },
         "change_1d": {
-          "ON": -0.0411,
-          "1W": 0.0068,
-          "1M": 0.0023,
-          "3M": 0.0012,
-          "6M": 0.0006
+          "ON": -0.0354,
+          "1W": -0.0181,
+          "1M": -0.003,
+          "3M": -0.0019,
+          "6M": -0.0013
         },
         "change_3d": {
-          "ON": 0.0151,
-          "1W": 0.0241,
-          "1M": 0.0018,
-          "3M": 0.0021,
-          "6M": 0.001
+          "ON": -0.0161,
+          "1W": 0.0044,
+          "1M": -0.0011,
+          "3M": 0.0007,
+          "6M": 0.0002
         },
         "history": [
           {
@@ -2032,32 +2063,41 @@
             "3M": 0.0624,
             "6M": 0.0653,
             "spot": 1.0817
+          },
+          {
+            "date": "2026-12-04",
+            "ON": 0.0418,
+            "1W": 0.0703,
+            "1M": 0.0595,
+            "3M": 0.0605,
+            "6M": 0.064,
+            "spot": 1.0826
           }
         ]
       },
       "USDJPY": {
-        "as_of": "2026-12-03",
-        "spot": 160.86,
+        "as_of": "2026-12-04",
+        "spot": 160.692,
         "term_structure": {
-          "ON": 0.081,
-          "1W": 0.0978,
-          "1M": 0.0767,
-          "3M": 0.0783,
-          "6M": 0.0803
+          "ON": 0.0495,
+          "1W": 0.076,
+          "1M": 0.0732,
+          "3M": 0.0774,
+          "6M": 0.0798
         },
         "change_1d": {
-          "ON": -0.0667,
-          "1W": -0.0033,
-          "1M": -0.0023,
-          "3M": -0.0007,
-          "6M": 0.0004
+          "ON": -0.0315,
+          "1W": -0.0218,
+          "1M": -0.0035,
+          "3M": -0.0009,
+          "6M": -0.0005
         },
         "change_3d": {
-          "ON": 0.0316,
-          "1W": 0.0375,
-          "1M": 0.0092,
-          "3M": 0.005,
-          "6M": 0.0027
+          "ON": -0.0218,
+          "1W": -0.001,
+          "1M": -0.0031,
+          "3M": 0.0004,
+          "6M": 0.0003
         },
         "history": [
           {
@@ -2491,32 +2531,41 @@
             "3M": 0.0783,
             "6M": 0.0803,
             "spot": 160.86
+          },
+          {
+            "date": "2026-12-04",
+            "ON": 0.0495,
+            "1W": 0.076,
+            "1M": 0.0732,
+            "3M": 0.0774,
+            "6M": 0.0798,
+            "spot": 160.692
           }
         ]
       },
       "GBPUSD": {
-        "as_of": "2026-12-03",
-        "spot": 1.2969,
+        "as_of": "2026-12-04",
+        "spot": 1.2985,
         "term_structure": {
-          "ON": 0.0724,
-          "1W": 0.0844,
-          "1M": 0.0625,
-          "3M": 0.0655,
-          "6M": 0.0687
+          "ON": 0.0417,
+          "1W": 0.0678,
+          "1M": 0.0598,
+          "3M": 0.0639,
+          "6M": 0.0675
         },
         "change_1d": {
-          "ON": -0.0428,
-          "1W": 0.004,
-          "1M": 0.0018,
-          "3M": 0.0015,
-          "6M": 0.0014
+          "ON": -0.0307,
+          "1W": -0.0166,
+          "1M": -0.0027,
+          "3M": -0.0016,
+          "6M": -0.0012
         },
         "change_3d": {
-          "ON": 0.0083,
-          "1W": 0.0197,
-          "1M": 0.0008,
-          "3M": 0.0022,
-          "6M": 0.0016
+          "ON": -0.0154,
+          "1W": 0.0032,
+          "1M": -0.0011,
+          "3M": 0.0005,
+          "6M": 0.0004
         },
         "history": [
           {
@@ -2950,32 +2999,41 @@
             "3M": 0.0655,
             "6M": 0.0687,
             "spot": 1.2969
+          },
+          {
+            "date": "2026-12-04",
+            "ON": 0.0417,
+            "1W": 0.0678,
+            "1M": 0.0598,
+            "3M": 0.0639,
+            "6M": 0.0675,
+            "spot": 1.2985
           }
         ]
       },
       "USDCHF": {
-        "as_of": "2026-12-03",
-        "spot": 0.8522,
+        "as_of": "2026-12-04",
+        "spot": 0.8525,
         "term_structure": {
-          "ON": 0.0886,
-          "1W": 0.1033,
-          "1M": 0.0732,
-          "3M": 0.0732,
-          "6M": 0.0747
+          "ON": 0.0538,
+          "1W": 0.0848,
+          "1M": 0.0711,
+          "3M": 0.0718,
+          "6M": 0.0744
         },
         "change_1d": {
-          "ON": -0.0479,
-          "1W": 0.0079,
-          "1M": 0.0021,
-          "3M": 0.0011,
-          "6M": 0.001
+          "ON": -0.0348,
+          "1W": -0.0185,
+          "1M": -0.0021,
+          "3M": -0.0014,
+          "6M": -0.0003
         },
         "change_3d": {
-          "ON": 0.013,
-          "1W": 0.0283,
-          "1M": 0.0024,
-          "3M": 0.0025,
-          "6M": 0.0017
+          "ON": -0.0156,
+          "1W": 0.0088,
+          "1M": 0.0001,
+          "3M": 0.0014,
+          "6M": 0.0018
         },
         "history": [
           {
@@ -3409,32 +3467,41 @@
             "3M": 0.0732,
             "6M": 0.0747,
             "spot": 0.8522
+          },
+          {
+            "date": "2026-12-04",
+            "ON": 0.0538,
+            "1W": 0.0848,
+            "1M": 0.0711,
+            "3M": 0.0718,
+            "6M": 0.0744,
+            "spot": 0.8525
           }
         ]
       },
       "USDCAD": {
-        "as_of": "2026-12-03",
-        "spot": 1.4266,
+        "as_of": "2026-12-04",
+        "spot": 1.4233,
         "term_structure": {
-          "ON": 0.0554,
-          "1W": 0.0656,
-          "1M": 0.0476,
-          "3M": 0.0485,
-          "6M": 0.0488
+          "ON": 0.0328,
+          "1W": 0.057,
+          "1M": 0.0465,
+          "3M": 0.0482,
+          "6M": 0.0489
         },
         "change_1d": {
-          "ON": -0.0378,
-          "1W": 0.0013,
+          "ON": -0.0226,
+          "1W": -0.0086,
           "1M": -0.0011,
-          "3M": 0.0008,
-          "6M": 0.0004
+          "3M": -0.0003,
+          "6M": 0.0001
         },
         "change_3d": {
-          "ON": 0.0054,
-          "1W": 0.0125,
-          "1M": -0.0003,
+          "ON": -0.0113,
+          "1W": 0.0038,
+          "1M": -0.0013,
           "3M": 0.0011,
-          "6M": 0.0005
+          "6M": 0.0009
         },
         "history": [
           {
@@ -3868,32 +3935,41 @@
             "3M": 0.0485,
             "6M": 0.0488,
             "spot": 1.4266
+          },
+          {
+            "date": "2026-12-04",
+            "ON": 0.0328,
+            "1W": 0.057,
+            "1M": 0.0465,
+            "3M": 0.0482,
+            "6M": 0.0489,
+            "spot": 1.4233
           }
         ]
       },
       "AUDUSD": {
-        "as_of": "2026-12-03",
-        "spot": 0.6625,
+        "as_of": "2026-12-04",
+        "spot": 0.6582,
         "term_structure": {
-          "ON": 0.0889,
-          "1W": 0.1082,
-          "1M": 0.08,
-          "3M": 0.0826,
-          "6M": 0.0847
+          "ON": 0.0631,
+          "1W": 0.0973,
+          "1M": 0.0832,
+          "3M": 0.0851,
+          "6M": 0.0868
         },
         "change_1d": {
-          "ON": -0.0601,
-          "1W": 0.0018,
-          "1M": 0.0002,
-          "3M": 0.0001,
-          "6M": 0.0004
+          "ON": -0.0258,
+          "1W": -0.0109,
+          "1M": 0.0032,
+          "3M": 0.0025,
+          "6M": 0.0021
         },
         "change_3d": {
-          "ON": -0.0073,
-          "1W": 0.0124,
-          "1M": -0.0036,
-          "3M": 0.0002,
-          "6M": 0.0003
+          "ON": -0.0239,
+          "1W": 0.0045,
+          "1M": 0.0007,
+          "3M": 0.0032,
+          "6M": 0.0028
         },
         "history": [
           {
@@ -4327,32 +4403,41 @@
             "3M": 0.0826,
             "6M": 0.0847,
             "spot": 0.6625
+          },
+          {
+            "date": "2026-12-04",
+            "ON": 0.0631,
+            "1W": 0.0973,
+            "1M": 0.0832,
+            "3M": 0.0851,
+            "6M": 0.0868,
+            "spot": 0.6582
           }
         ]
       },
       "NZDUSD": {
-        "as_of": "2026-12-03",
-        "spot": 0.5392,
+        "as_of": "2026-12-04",
+        "spot": 0.5376,
         "term_structure": {
-          "ON": 0.0841,
-          "1W": 0.1144,
-          "1M": 0.0828,
-          "3M": 0.0849,
-          "6M": 0.0865
+          "ON": 0.0623,
+          "1W": 0.102,
+          "1M": 0.0869,
+          "3M": 0.088,
+          "6M": 0.0891
         },
         "change_1d": {
-          "ON": -0.0644,
-          "1W": 0.0024,
-          "1M": -0.0002,
-          "3M": -0.0001,
-          "6M": 0
+          "ON": -0.0218,
+          "1W": -0.0124,
+          "1M": 0.0041,
+          "3M": 0.0031,
+          "6M": 0.0026
         },
         "change_3d": {
-          "ON": -0.0073,
-          "1W": 0.0246,
-          "1M": -0.0038,
-          "3M": -0.001,
-          "6M": -0.001
+          "ON": -0.0189,
+          "1W": 0.0073,
+          "1M": 0.0003,
+          "3M": 0.0018,
+          "6M": 0.0015
         },
         "history": [
           {
@@ -4786,23 +4871,32 @@
             "3M": 0.0849,
             "6M": 0.0865,
             "spot": 0.5392
+          },
+          {
+            "date": "2026-12-04",
+            "ON": 0.0623,
+            "1W": 0.102,
+            "1M": 0.0869,
+            "3M": 0.088,
+            "6M": 0.0891,
+            "spot": 0.5376
           }
         ]
       },
       "GOLD": {
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "term_structure": {
-          "ON": 0.2353
+          "ON": 0.238
         },
         "change_1d": {
-          "ON": 0.0017,
+          "ON": 0.0027,
           "1W": null,
           "1M": null,
           "3M": null,
           "6M": null
         },
         "change_3d": {
-          "ON": -0.0007,
+          "ON": 0.0031,
           "1W": null,
           "1M": null,
           "3M": null,
@@ -4904,6 +4998,10 @@
           {
             "date": "2026-12-03",
             "ON": 0.2353
+          },
+          {
+            "date": "2026-12-04",
+            "ON": 0.238
           }
         ]
       }
@@ -4911,52 +5009,52 @@
     "ranking_by_1m_vol": [
       {
         "pair": "NZDUSD",
-        "vol_1m": 0.0828,
-        "vol_3m": 0.0849,
-        "vol_1w": 0.1144,
-        "spot": 0.5392
+        "vol_1m": 0.0869,
+        "vol_3m": 0.088,
+        "vol_1w": 0.102,
+        "spot": 0.5376
       },
       {
         "pair": "AUDUSD",
-        "vol_1m": 0.08,
-        "vol_3m": 0.0826,
-        "vol_1w": 0.1082,
-        "spot": 0.6625
+        "vol_1m": 0.0832,
+        "vol_3m": 0.0851,
+        "vol_1w": 0.0973,
+        "spot": 0.6582
       },
       {
         "pair": "USDJPY",
-        "vol_1m": 0.0767,
-        "vol_3m": 0.0783,
-        "vol_1w": 0.0978,
-        "spot": 160.86
+        "vol_1m": 0.0732,
+        "vol_3m": 0.0774,
+        "vol_1w": 0.076,
+        "spot": 160.692
       },
       {
         "pair": "USDCHF",
-        "vol_1m": 0.0732,
-        "vol_3m": 0.0732,
-        "vol_1w": 0.1033,
-        "spot": 0.8522
-      },
-      {
-        "pair": "EURUSD",
-        "vol_1m": 0.0625,
-        "vol_3m": 0.0624,
-        "vol_1w": 0.0884,
-        "spot": 1.0817
+        "vol_1m": 0.0711,
+        "vol_3m": 0.0718,
+        "vol_1w": 0.0848,
+        "spot": 0.8525
       },
       {
         "pair": "GBPUSD",
-        "vol_1m": 0.0625,
-        "vol_3m": 0.0655,
-        "vol_1w": 0.0844,
-        "spot": 1.2969
+        "vol_1m": 0.0598,
+        "vol_3m": 0.0639,
+        "vol_1w": 0.0678,
+        "spot": 1.2985
+      },
+      {
+        "pair": "EURUSD",
+        "vol_1m": 0.0595,
+        "vol_3m": 0.0605,
+        "vol_1w": 0.0703,
+        "spot": 1.0826
       },
       {
         "pair": "USDCAD",
-        "vol_1m": 0.0476,
-        "vol_3m": 0.0485,
-        "vol_1w": 0.0656,
-        "spot": 1.4266
+        "vol_1m": 0.0465,
+        "vol_3m": 0.0482,
+        "vol_1w": 0.057,
+        "spot": 1.4233
       }
     ]
   },
@@ -4964,20 +5062,20 @@
     "ranking": [
       {
         "pair": "USDCHF",
-        "yield_diff": 0.0449,
-        "yield_diff_bp": 449,
-        "vol_1m": 0.0732,
-        "vol_3m": 0.0732,
-        "vol_1w": 0.1033,
-        "carry_vol_1m": 0.6135,
-        "carry_vol_3m": 0.6135,
-        "slope_1m_3m": 0,
-        "chg_3d_1m": 0.0024,
-        "chg_3d_1w": 0.0283,
-        "spot": 0.8522,
+        "yield_diff": 0.0444,
+        "yield_diff_bp": 444,
+        "vol_1m": 0.0711,
+        "vol_3m": 0.0718,
+        "vol_1w": 0.0848,
+        "carry_vol_1m": 0.6238,
+        "carry_vol_3m": 0.6177,
+        "slope_1m_3m": 0.0007,
+        "chg_3d_1m": 0.0001,
+        "chg_3d_1w": 0.0088,
+        "spot": 0.8525,
         "signals": {
           "carry": "Attractive",
-          "vol_spike": true,
+          "vol_spike": false,
           "vol_crush": false,
           "vol_expansion": false,
           "term_structure": "Flat"
@@ -4985,41 +5083,41 @@
       },
       {
         "pair": "USDJPY",
-        "yield_diff": 0.0235,
-        "yield_diff_bp": 235,
-        "vol_1m": 0.0767,
-        "vol_3m": 0.0783,
-        "vol_1w": 0.0978,
-        "carry_vol_1m": 0.306,
-        "carry_vol_3m": 0.2997,
-        "slope_1m_3m": 0.0016,
-        "chg_3d_1m": 0.0092,
-        "chg_3d_1w": 0.0375,
-        "spot": 160.86,
+        "yield_diff": 0.0226,
+        "yield_diff_bp": 226,
+        "vol_1m": 0.0732,
+        "vol_3m": 0.0774,
+        "vol_1w": 0.076,
+        "carry_vol_1m": 0.3093,
+        "carry_vol_3m": 0.2925,
+        "slope_1m_3m": 0.0042,
+        "chg_3d_1m": -0.0031,
+        "chg_3d_1w": -0.001,
+        "spot": 160.692,
         "signals": {
           "carry": "Attractive",
-          "vol_spike": true,
+          "vol_spike": false,
           "vol_crush": false,
-          "vol_expansion": true,
-          "term_structure": "Flat"
+          "vol_expansion": false,
+          "term_structure": "Steep"
         }
       },
       {
         "pair": "USDCAD",
-        "yield_diff": 0.0125,
-        "yield_diff_bp": 125,
-        "vol_1m": 0.0476,
-        "vol_3m": 0.0485,
-        "vol_1w": 0.0656,
-        "carry_vol_1m": 0.2616,
-        "carry_vol_3m": 0.2567,
-        "slope_1m_3m": 0.0009,
-        "chg_3d_1m": -0.0003,
-        "chg_3d_1w": 0.0125,
-        "spot": 1.4266,
+        "yield_diff": 0.0127,
+        "yield_diff_bp": 127,
+        "vol_1m": 0.0465,
+        "vol_3m": 0.0482,
+        "vol_1w": 0.057,
+        "carry_vol_1m": 0.2723,
+        "carry_vol_3m": 0.2627,
+        "slope_1m_3m": 0.0017,
+        "chg_3d_1m": -0.0013,
+        "chg_3d_1w": 0.0038,
+        "spot": 1.4233,
         "signals": {
           "carry": "Attractive",
-          "vol_spike": true,
+          "vol_spike": false,
           "vol_crush": false,
           "vol_expansion": false,
           "term_structure": "Flat"
@@ -5027,41 +5125,41 @@
       },
       {
         "pair": "GBPUSD",
-        "yield_diff": 0.0017,
-        "yield_diff_bp": 17,
-        "vol_1m": 0.0625,
-        "vol_3m": 0.0655,
-        "vol_1w": 0.0844,
-        "carry_vol_1m": 0.0274,
-        "carry_vol_3m": 0.0261,
-        "slope_1m_3m": 0.003,
-        "chg_3d_1m": 0.0008,
-        "chg_3d_1w": 0.0197,
-        "spot": 1.2969,
+        "yield_diff": 0.0016,
+        "yield_diff_bp": 16,
+        "vol_1m": 0.0598,
+        "vol_3m": 0.0639,
+        "vol_1w": 0.0678,
+        "carry_vol_1m": 0.0264,
+        "carry_vol_3m": 0.0247,
+        "slope_1m_3m": 0.0041,
+        "chg_3d_1m": -0.0011,
+        "chg_3d_1w": 0.0032,
+        "spot": 1.2985,
         "signals": {
           "carry": "Neutral",
-          "vol_spike": true,
+          "vol_spike": false,
           "vol_crush": false,
           "vol_expansion": false,
-          "term_structure": "Flat"
+          "term_structure": "Steep"
         }
       },
       {
         "pair": "AUDUSD",
-        "yield_diff": -0.002,
-        "yield_diff_bp": -20,
-        "vol_1m": 0.08,
-        "vol_3m": 0.0826,
-        "vol_1w": 0.1082,
-        "carry_vol_1m": -0.0248,
-        "carry_vol_3m": -0.024,
-        "slope_1m_3m": 0.0026,
-        "chg_3d_1m": -0.0036,
-        "chg_3d_1w": 0.0124,
-        "spot": 0.6625,
+        "yield_diff": -0.0016,
+        "yield_diff_bp": -16,
+        "vol_1m": 0.0832,
+        "vol_3m": 0.0851,
+        "vol_1w": 0.0973,
+        "carry_vol_1m": -0.0197,
+        "carry_vol_3m": -0.0193,
+        "slope_1m_3m": 0.0019,
+        "chg_3d_1m": 0.0007,
+        "chg_3d_1w": 0.0045,
+        "spot": 0.6582,
         "signals": {
           "carry": "Avoid / Expensive",
-          "vol_spike": true,
+          "vol_spike": false,
           "vol_crush": false,
           "vol_expansion": false,
           "term_structure": "Flat"
@@ -5069,20 +5167,20 @@
       },
       {
         "pair": "NZDUSD",
-        "yield_diff": -0.003,
-        "yield_diff_bp": -30,
-        "vol_1m": 0.0828,
-        "vol_3m": 0.0849,
-        "vol_1w": 0.1144,
-        "carry_vol_1m": -0.0357,
-        "carry_vol_3m": -0.0349,
-        "slope_1m_3m": 0.0021,
-        "chg_3d_1m": -0.0038,
-        "chg_3d_1w": 0.0246,
-        "spot": 0.5392,
+        "yield_diff": -0.0023,
+        "yield_diff_bp": -23,
+        "vol_1m": 0.0869,
+        "vol_3m": 0.088,
+        "vol_1w": 0.102,
+        "carry_vol_1m": -0.0265,
+        "carry_vol_3m": -0.0261,
+        "slope_1m_3m": 0.0011,
+        "chg_3d_1m": 0.0003,
+        "chg_3d_1w": 0.0073,
+        "spot": 0.5376,
         "signals": {
           "carry": "Avoid / Expensive",
-          "vol_spike": true,
+          "vol_spike": false,
           "vol_crush": false,
           "vol_expansion": false,
           "term_structure": "Flat"
@@ -5090,20 +5188,20 @@
       },
       {
         "pair": "EURUSD",
-        "yield_diff": -0.018,
-        "yield_diff_bp": -180,
-        "vol_1m": 0.0625,
-        "vol_3m": 0.0624,
-        "vol_1w": 0.0884,
-        "carry_vol_1m": -0.2878,
-        "carry_vol_3m": -0.2883,
-        "slope_1m_3m": -0.0001,
-        "chg_3d_1m": 0.0018,
-        "chg_3d_1w": 0.0241,
-        "spot": 1.0817,
+        "yield_diff": -0.0179,
+        "yield_diff_bp": -179,
+        "vol_1m": 0.0595,
+        "vol_3m": 0.0605,
+        "vol_1w": 0.0703,
+        "carry_vol_1m": -0.3017,
+        "carry_vol_3m": -0.2967,
+        "slope_1m_3m": 0.001,
+        "chg_3d_1m": -0.0011,
+        "chg_3d_1w": 0.0044,
+        "spot": 1.0826,
         "signals": {
           "carry": "Avoid / Expensive",
-          "vol_spike": true,
+          "vol_spike": false,
           "vol_crush": false,
           "vol_expansion": false,
           "term_structure": "Flat"
@@ -5114,80 +5212,80 @@
       {
         "pair": "EURUSD",
         "carry": "Avoid / Expensive",
-        "vol_spike": true,
+        "vol_spike": false,
         "vol_crush": false,
         "vol_expansion": false,
         "term_structure": "Flat",
-        "note": "Short-dated vol elevated → event risk / positioning caution"
+        "note": null
       },
       {
         "pair": "USDJPY",
         "carry": "Attractive",
-        "vol_spike": true,
+        "vol_spike": false,
         "vol_crush": false,
-        "vol_expansion": true,
-        "term_structure": "Flat",
-        "note": "Short-dated vol elevated → event risk / positioning caution"
+        "vol_expansion": false,
+        "term_structure": "Steep",
+        "note": null
       },
       {
         "pair": "GBPUSD",
         "carry": "Neutral",
-        "vol_spike": true,
+        "vol_spike": false,
         "vol_crush": false,
         "vol_expansion": false,
-        "term_structure": "Flat",
-        "note": "Short-dated vol elevated → event risk / positioning caution"
+        "term_structure": "Steep",
+        "note": null
       },
       {
         "pair": "USDCHF",
         "carry": "Attractive",
-        "vol_spike": true,
+        "vol_spike": false,
         "vol_crush": false,
         "vol_expansion": false,
         "term_structure": "Flat",
-        "note": "Short-dated vol elevated → event risk / positioning caution"
+        "note": null
       },
       {
         "pair": "USDCAD",
         "carry": "Attractive",
-        "vol_spike": true,
+        "vol_spike": false,
         "vol_crush": false,
         "vol_expansion": false,
         "term_structure": "Flat",
-        "note": "Short-dated vol elevated → event risk / positioning caution"
+        "note": null
       },
       {
         "pair": "AUDUSD",
         "carry": "Avoid / Expensive",
-        "vol_spike": true,
+        "vol_spike": false,
         "vol_crush": false,
         "vol_expansion": false,
         "term_structure": "Flat",
-        "note": "Short-dated vol elevated → event risk / positioning caution"
+        "note": null
       },
       {
         "pair": "NZDUSD",
         "carry": "Avoid / Expensive",
-        "vol_spike": true,
+        "vol_spike": false,
         "vol_crush": false,
         "vol_expansion": false,
         "term_structure": "Flat",
-        "note": "Short-dated vol elevated → event risk / positioning caution"
+        "note": null
       }
     ],
     "notes": "carry_vol = yield differential / implied vol. Higher = better risk-adjusted carry."
   },
   "risk_sentiment": {
-    "us_10y": 5.09,
-    "germany_10y": 3.29,
-    "swiss_10y": 0.6,
-    "italy_germany_bp": 103,
+    "us_10y": 5.02,
+    "germany_10y": 3.22,
+    "swiss_10y": 0.58,
+    "italy_germany_bp": 101,
     "spain_germany_bp": 54,
     "gold_price": null,
     "gold_3d_vol_chg": null,
-    "usdchf_spot": 0.8522,
-    "usdchf_1m_vol": 0.0732,
-    "eurusd_1m_vol": 0.0625,
+    "usdchf_spot": 0.8525,
+    "usdchf_1m_vol": 0.0711,
+    "eurusd_1m_vol": 0.0595,
     "risk_tone": "Neutral",
     "notes": [
       "Rising Italy/Spain–Germany spreads + rising EURUSD vol → peripheral stress",
@@ -5197,19 +5295,19 @@
     ]
   },
   "gold": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "term_structure": {
-      "ON": 0.2353
+      "ON": 0.238
     },
     "change_1d": {
-      "ON": 0.0017,
+      "ON": 0.0027,
       "1W": null,
       "1M": null,
       "3M": null,
       "6M": null
     },
     "change_3d": {
-      "ON": -0.0007,
+      "ON": 0.0031,
       "1W": null,
       "1M": null,
       "3M": null,
